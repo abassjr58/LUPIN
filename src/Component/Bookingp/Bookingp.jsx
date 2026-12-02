@@ -6,19 +6,19 @@ function Bookingp() {
   const items = [
     {
       title: "Book Your Ticket",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnuRKG4QNniE_dqnOCTURPDcSiHK7xZDPskPaanp4Ccg&s=10"
+      image: "https://media.gettyimages.com/id/2244102555/photo/buying-movie-tickets.jpg?s=612x612&w=gi&k=20&c=oGBsCGOAKLMnsEvTCSATgw0s7Duuz-_rOPWLPEHUiYU="
     },
     {
       title: "Explore Movies",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoSpB54iaaY3a8yZStpZ4F_YsxgN84Nc2c0DxL_vjIFQ&s=10"
+      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK1htv3PoMyhnOxfOnGyolhznO0B4xDn-MDc2oU83aVwQ5jl3iU3O3BY40&s=10"
     },
     {
       title: "Choose Your Seat",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwd585VLDSnzdyl5qPnxZNxKGcNG7cOw1ku1jw5fQH0Q&s=10"
+      image: "https://media.istockphoto.com/id/1406531590/photo/red-cinema-seats-and-cola-popcorn-and-glasses-in-empty-theater-cinema-movie-theater-concept.jpg?s=612x612&w=0&k=20&c=UJ0Fw0odL6etS3f1obe11kRWfIoMBqGJ8E1jpXZHfdE="
     },
     {
       title: "Book Now",
-      image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvQvR2HyxjFxJhJQc0dkfkHL0yGcT1nokkC6nRTMI-5Q&s=10"
+      image: "https://media.gettyimages.com/id/1936997329/photo/happy-couple-buying-movie-tickets-in-theatre.jpg?s=612x612&w=gi&k=20&c=ncocRqNmdLrcZoQi66gMUdtJ7N6gBQDJvHbjnAbe_R4="
     }
   ];
 
