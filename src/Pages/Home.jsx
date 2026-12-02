@@ -1,7 +1,7 @@
 
 
 import NowShowing from "../Component/Home/NowShowing";
-import ComingSoon from "../Component/Home/Comingsoon";
+import ComingSoon from "../Component/Home/ComingSoon";
 import Slider from "../Component/Home/Slider";
 
 const Home = () => {

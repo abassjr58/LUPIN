@@ -14,7 +14,7 @@ function Header() {
         <Navbar.Collapse id="basic-navbar-nav">
           <Nav className="me-auto">
             <Nav.Link href="/">Home</Nav.Link>
-            <Nav.Link href="/about">About</Nav.Link>
+            <Nav.Link href="/aboutus">About Us</Nav.Link>
             <Nav.Link href="/booking">Booking</Nav.Link>
             <Nav.Link href="/service">Service</Nav.Link>
              <Nav.Link href="/contact">Contact</Nav.Link>
